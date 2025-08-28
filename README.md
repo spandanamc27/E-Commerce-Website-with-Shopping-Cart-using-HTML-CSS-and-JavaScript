@@ -1,0 +1,2 @@
+# E-Commerce-Website-with-Shopping-Cart-using-HTML-CSS-and-JavaScript
+The E-Commerce Website is a front-end web application designed to simulate the core functionality of an online shopping platform. The system allows users to browse products from different categories such as Books, Clothing, Electronics, and Home Appliances, add items to their cart, and view a dynamically updated shopping cart with the total cost.
